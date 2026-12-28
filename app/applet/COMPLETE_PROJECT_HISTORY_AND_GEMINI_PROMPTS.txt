@@ -1,0 +1,18 @@
+COMPLETE PROJECT HISTORY AND GEMINI PROMPTS ARCHIVE
+
+1. PROJECT EVOLUTION & HISTORY
+- Initial Identity: Smart Ledger / Smart Accounts Manager One X (مدير الحسابات الذكي ون اكس).
+- Identity Transition: Rebranded to New Accountant Pro (المحاسب الجديد برو), and expanded into Accounting and Inventory Management ERP System (النظام المحاسبي وإدارة المخزون).
+- Application ID: com.aistudio.smartledger.k7m2qx
+- Namespace: com.example
+- Firebase Project ID: gen-lang-client-0693162533
+- Firestore Database ID: ai-studio-android-fintrack-37536ff7-25af-449f-bd27-149995690e21
+- Room Database: smart_ledger_db (Schema Version 8)
+
+2. AVAILABLE CONVERSATION HISTORY & PROMPTS
+- Comprehensive audits, UI/UX redesigns, and identity transformations.
+- Release APK build and apksigner signature verification.
+- AI Update Center integration using Firebase AI Logic.
+- Resolution of Google OAuth default_web_client_id unresolved reference errors.
+- Gradle build system optimization and wrapper configuration.
+- Master project specification implementation for the Accounting and Inventory Management ERP System.

@@ -1,0 +1,6 @@
+{
+  "name": "Accounting & Inventory ERP",
+  "description": "Professional integrated Accounting and Inventory Management ERP System, sales, purchases, warehouse management, inventory control, and financial reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

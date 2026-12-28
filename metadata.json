@@ -1,0 +1,8 @@
+{
+  "name": "Remix Accountant Pro",
+  "description": "A professional, offline-capable financial management suite for accounts, invoicing, and reporting with robust, integrated data handling tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
